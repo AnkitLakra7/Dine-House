@@ -1,6 +1,6 @@
-# Dine House — Premium Restaurant Website
+# Dine House — Restaurant Website
 
-A modern, responsive, multi-page restaurant website built with **HTML5**, **CSS3**, and **Vanilla JavaScript (ES6+)** for **Dine House**, located at **Prasandi Market, Block F, Gamma 1, Greater Noida, Uttar Pradesh – 201310, India** (`+91 95404 01524`).
+A modern, responsive, multi-page restaurant website built with **HTML5**, **CSS3**, and **Vanilla JavaScript (ES6+)** for **Dine House**, located at **Prasandi Market, Block F, Gamma 1, Greater Noida, Uttar Pradesh – 201310, India** 
 
 ## Project Folder Structure
 
@@ -48,11 +48,6 @@ DineHouse/
 4. Right-click `index.html` in the VS Code Explorer and select **Open with Live Server** (or click **Go Live** in the bottom-right status bar).
 5. Your default browser will open `http://127.0.0.1:5500/index.html`.
 
-## Sample Promo Codes (Cart Page)
-
-- `DINE10` — 10% off orders ₹299 and above
-- `DINE15` — 15% off Today's Special orders ₹499 and above
-- `WELCOME100` — ₹100 flat off orders ₹599 and above
 
 ## Demonstration Notes
 
