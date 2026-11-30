@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse the full Dine House multi-cuisine menu with category filters, search, Veg/Non-Veg labels, and price sorting.">
+  <title>Our Menu | Dine House — Greater Noida</title>
+  <link rel="icon" type="image/svg+xml" href="images/logo/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/menu.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo" aria-label="Dine House Home">
+        <img src="images/logo/dine-house-logo.svg" alt="Dine House Logo">
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="menu.html" class="active">Menu</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="reservation.html">Reservation</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="cart.html" class="nav-cart-btn" aria-label="Shopping Cart">
+          <i class="bi bi-bag"></i>
+          <span class="cart-badge">0</span>
+        </a>
+        <div class="nav-auth-area" id="navAuthArea">
+          <a href="login.html" class="btn btn-primary btn-sm"><i class="bi bi-person"></i> Login</a>
+        </div>
+        <button type="button" class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle Menu">
+          <i class="bi bi-list"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <h1>Our Multi-Cuisine Menu</h1>
+        <p>North Indian, Tandoori, Chinese, Italian, Asian, Continental, Desserts & Beverages.</p>
+        <div class="breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>Menu</span></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="sample-notice">
+          <i class="bi bi-info-circle-fill"></i>
+          <span><strong>Sample Menu Prices & Ratings:</strong> Prices shown in Indian Rupees (₹) and dish ratings are sample figures provided for demonstration and verification.</span>
+        </div>
+
+        <div class="menu-controls">
+          <div class="menu-search-sort">
+            <div class="search-input-wrap">
+              <i class="bi bi-search"></i>
+              <input type="search" id="menuSearchInput" class="form-control" placeholder="Search dishes (e.g. Paneer, Tandoori, Risotto, Brownie)...">
+            </div>
+            <div>
+              <select id="menuDietSelect" class="form-control" aria-label="Filter by Dietary Preference">
+                <option value="all">All Dietary Types</option>
+                <option value="veg">Pure Vegetarian Only</option>
+                <option value="non-veg">Non-Vegetarian Only</option>
+              </select>
+            </div>
+            <div>
+              <select id="menuSortSelect" class="form-control" aria-label="Sort Menu Items">
+                <option value="default">Sort: Featured</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+                <option value="rating-desc">Highest Sample Rating</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="category-pills" id="categoryPills" role="tablist" aria-label="Cuisine Categories">
+            <button type="button" class="filter-pill active" data-category="All">All Items</button>
+            <button type="button" class="filter-pill" data-category="North Indian">North Indian</button>
+            <button type="button" class="filter-pill" data-category="Chinese">Chinese</button>
+            <button type="button" class="filter-pill" data-category="Italian">Italian</button>
+            <button type="button" class="filter-pill" data-category="Asian">Asian</button>
+            <button type="button" class="filter-pill" data-category="Continental">Continental</button>
+            <button type="button" class="filter-pill" data-category="Tandoori">Tandoori</button>
+            <button type="button" class="filter-pill" data-category="Desserts">Desserts</button>
+            <button type="button" class="filter-pill" data-category="Beverages">Beverages</button>
+          </div>
+        </div>
+
+        <div class="menu-results-meta">
+          <span id="menuResultsCount">Loading dishes...</span>
+          <a href="cart.html" style="color:var(--color-orange); font-weight:600;"><i class="bi bi-bag"></i> Go to Shopping Cart</a>
+        </div>
+
+        <div class="dishes-grid" id="menuGrid"></div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand-logo">
+          <img src="images/logo/dine-house-logo.svg" alt="Dine House Logo">
+        </a>
+        <p>
+          A multi-cuisine dining destination in Gamma 1, Greater Noida bringing together North Indian, Tandoori, Chinese, Italian, Asian, and Continental flavours in a warm, refined setting.
+        </p>
+        <div class="social-links" aria-label="Social Media Links">
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+          <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+          <a href="https://wa.me/919540401524" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+          <a href="https://maps.google.com/?q=Prasandi+Market,+Block+F,+Gamma+1,+Greater+Noida,+Uttar+Pradesh+201310" target="_blank" rel="noopener noreferrer" aria-label="Google Maps"><i class="bi bi-geo-alt"></i></a>
+        </div>
+      </div>
+
+      <div>
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="menu.html">Our Menu</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="reservation.html">Table Reservation</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Guest Services</h4>
+        <ul class="footer-links">
+          <li><a href="cart.html">Shopping Cart</a></li>
+          <li><a href="checkout.html">Checkout</a></li>
+          <li><a href="login.html">Guest Login</a></li>
+          <li><a href="register.html">Create Account</a></li>
+          <li><a href="food-details.html?id=1">Chef's Signature Dish</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Visit & Hours</h4>
+        <ul class="footer-contact">
+          <li>
+            <i class="bi bi-geo-alt-fill"></i>
+            <span>Prasandi Market, Block F, Gamma 1, Greater Noida, Uttar Pradesh – 201310, India</span>
+          </li>
+          <li>
+            <i class="bi bi-telephone-fill"></i>
+            <a href="tel:+919540401524">+91 95404 01524</a>
+          </li>
+          <li>
+            <i class="bi bi-clock-fill"></i>
+            <span>Mon – Sun: 11:30 AM – 11:00 PM<br><small style="opacity:0.75;">(Sample hours — call to confirm)</small></span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>&copy; 2026 Dine House, Greater Noida. All Rights Reserved.</span>
+      <span>Sample menu prices, ratings, hours & offers displayed for website preview.</span>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+  <script src="js/menu.js"></script>
+</body>
+</html>

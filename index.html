@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Dine House in Prasandi Market, Block F, Gamma 1, Greater Noida — North Indian, Chinese, Italian, Asian, Continental & Tandoori restaurant.">
+  <title>Dine House | Experience the Taste of Happiness — Greater Noida</title>
+  <link rel="icon" type="image/svg+xml" href="images/logo/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo" aria-label="Dine House Home">
+        <img src="images/logo/dine-house-logo.svg" alt="Dine House Logo">
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="reservation.html">Reservation</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="cart.html" class="nav-cart-btn" aria-label="Shopping Cart">
+          <i class="bi bi-bag"></i>
+          <span class="cart-badge">0</span>
+        </a>
+        <div class="nav-auth-area" id="navAuthArea">
+          <a href="login.html" class="btn btn-primary btn-sm"><i class="bi bi-person"></i> Login</a>
+        </div>
+        <button type="button" class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle Menu">
+          <i class="bi bi-list"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <!-- B. Hero Section -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-content reveal">
+          <div class="hero-badge">
+            <i class="bi bi-stars"></i> Gamma 1, Greater Noida • Multi-Cuisine Fine Dining
+          </div>
+          <h1>Experience the <span>Taste of Happiness</span></h1>
+          <p class="hero-subtitle">Delicious Food, Beautiful Moments, Unforgettable Memories.</p>
+          <div class="hero-actions">
+            <a href="menu.html" class="btn btn-primary"><i class="bi bi-bag-check"></i> Order Now</a>
+            <a href="#popular-dishes" class="btn btn-outline-gold"><i class="bi bi-journal-text"></i> Explore Menu</a>
+          </div>
+          <div class="hero-meta">
+            <div class="hero-meta-item">
+              <i class="bi bi-geo-alt-fill"></i>
+              <span>Prasandi Market, Block F, Gamma 1, Greater Noida</span>
+            </div>
+            <div class="hero-meta-item">
+              <i class="bi bi-telephone-fill"></i>
+              <span>+91 95404 01524</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- C. About Section -->
+    <section class="section section-alt" id="about-preview">
+      <div class="container split-grid">
+        <div class="split-image-wrap reveal">
+          <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=1000&q=80" alt="Dine House Restaurant Interior Ambience" onerror="this.onerror=null;this.src='images/restaurant/interior-fallback.svg';">
+          <div class="split-badge-card">
+            <strong>Dine House</strong>
+            <span>Prasandi Market • Gamma 1, Greater Noida</span>
+          </div>
+        </div>
+        <div class="reveal">
+          <span class="section-subtitle"><i class="bi bi-award"></i> About Dine House</span>
+          <h2 class="section-title">Crafted Hospitality & Multi-Cuisine Mastery</h2>
+          <p style="color: var(--color-text-muted); margin-bottom: 16px;">
+            Located in the heart of Prasandi Market, Block F, Gamma 1, Greater Noida, <strong>Dine House</strong> brings families, friends, and food lovers together around richly layered Indian classics and global favourites.
+          </p>
+          <p style="color: var(--color-text-muted);">
+            Every dish is prepared fresh to order using hand-picked produce, aromatic whole spices, and hygienic kitchen standards—from smoky charcoal tandoori platters to wok-tossed Asian bowls and handcrafted desserts.
+          </p>
+          <ul class="feature-checklist">
+            <li><i class="bi bi-check-circle-fill"></i> Fresh Daily Produce</li>
+            <li><i class="bi bi-check-circle-fill"></i> 8 Distinct Cuisines</li>
+            <li><i class="bi bi-check-circle-fill"></i> Family-Friendly Ambience</li>
+            <li><i class="bi bi-check-circle-fill"></i> Hygienic Kitchen Craft</li>
+          </ul>
+          <a href="about.html" class="btn btn-dark">Learn More <i class="bi bi-arrow-right"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- D. Popular Dishes -->
+    <section class="section" id="popular-dishes">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-subtitle"><i class="bi bi-fire"></i> Guest Favourites</span>
+          <h2 class="section-title">Popular Dishes</h2>
+          <p class="section-desc">Explore signature plates across North Indian, Tandoori, Chinese, Italian, Asian, and Desserts.</p>
+        </div>
+
+        <div class="sample-notice reveal">
+          <i class="bi bi-info-circle-fill"></i>
+          <span><strong>Preview Notice:</strong> Menu prices in INR (₹), star ratings, and promotional offers shown across this website are sample figures for demonstration.</span>
+        </div>
+
+        <div class="dishes-grid reveal" id="popularDishesGrid"></div>
+
+        <div style="text-align: center; margin-top: 42px;">
+          <a href="menu.html" class="btn btn-primary">View Complete Interactive Menu <i class="bi bi-arrow-right"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- E. Food Categories -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-subtitle"><i class="bi bi-grid-fill"></i> Culinary Spectrum</span>
+          <h2 class="section-title">Explore Food Categories</h2>
+          <p class="section-desc">Select any cuisine category to browse dedicated dishes on our menu.</p>
+        </div>
+
+        <div class="categories-grid reveal">
+          <a href="menu.html?category=North%20Indian" class="category-card">
+            <div class="category-icon"><i class="bi bi-fire"></i></div>
+            <h3>Indian</h3>
+            <p>Rich curries, biryanis & tandoori classics</p>
+          </a>
+          <a href="menu.html?category=Chinese" class="category-card">
+            <div class="category-icon"><i class="bi bi-egg-fried"></i></div>
+            <h3>Chinese</h3>
+            <p>High-flame wok noodles & starters</p>
+          </a>
+          <a href="menu.html?category=Italian" class="category-card">
+            <div class="category-icon"><i class="bi bi-pie-chart-fill"></i></div>
+            <h3>Italian</h3>
+            <p>Artisanal pastas, risottos & pizzas</p>
+          </a>
+          <a href="menu.html?category=Asian" class="category-card">
+            <div class="category-icon"><i class="bi bi-flower1"></i></div>
+            <h3>Asian</h3>
+            <p>Thai curries, dim sum & teriyaki bowls</p>
+          </a>
+          <a href="menu.html?category=Desserts" class="category-card">
+            <div class="category-icon"><i class="bi bi-cake2-fill"></i></div>
+            <h3>Desserts</h3>
+            <p>Sizzling brownies & Indian fusion sweets</p>
+          </a>
+          <a href="menu.html?category=Beverages" class="category-card">
+            <div class="category-icon"><i class="bi bi-cup-straw"></i></div>
+            <h3>Beverages</h3>
+            <p>Mocktails, frappes & traditional lassi</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- F. Today's Special -->
+    <section class="section">
+      <div class="container">
+        <div class="special-banner reveal">
+          <div>
+            <span class="special-tag"><i class="bi bi-lightning-charge-fill"></i> Today's Special • Sample Offer (Code: DINE15)</span>
+            <h2>Dine House Grand Tandoori Platter</h2>
+            <p>
+              A sizzling charcoal-roasted feast featuring Murgh Malai Tikka, Lamb Seekh Kebab, Tandoori Tangdi, and Ajwaini Fish Tikka served with mint chutney and laccha onions. Apply sample code <strong>DINE15</strong> in your cart for 15% off!
+            </p>
+            <div class="special-price-row">
+              <span class="special-price">₹645 <small style="font-size:0.8rem; font-weight:400;">(Sample Price)</small></span>
+              <span class="special-old-price">₹760</span>
+            </div>
+            <div style="display:flex; gap:14px; flex-wrap:wrap;">
+              <button type="button" class="btn btn-primary" onclick="window.DineHouse.addToCart(5, 1)">
+                <i class="bi bi-bag-plus"></i> Order Now
+              </button>
+              <a href="food-details.html?id=5" class="btn btn-outline-gold">View Dish Details</a>
+            </div>
+          </div>
+          <div class="special-image">
+            <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=900&q=80" alt="Dine House Grand Tandoori Platter" onerror="this.onerror=null;this.src='images/food/dish-fallback.svg';">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- G. Why Choose Us -->
+    <section class="section section-dark">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-subtitle"><i class="bi bi-gem"></i> Our Promise</span>
+          <h2 class="section-title">Why Choose Dine House</h2>
+          <p class="section-desc">Five pillars that define every plate and every table experience in Greater Noida.</p>
+        </div>
+
+        <div class="why-grid reveal">
+          <div class="why-card">
+            <div class="why-icon"><i class="bi bi-basket2-fill"></i></div>
+            <h3>Fresh Ingredients</h3>
+            <p>Farm-fresh vegetables, premium dairy, and whole-ground spices sourced daily.</p>
+          </div>
+          <div class="why-card">
+            <div class="why-icon"><i class="bi bi-person-badge-fill"></i></div>
+            <h3>Experienced Chefs</h3>
+            <p>Dedicated specialists across Indian tandoor, Asian wok, and Continental kitchens.</p>
+          </div>
+          <div class="why-card">
+            <div class="why-icon"><i class="bi bi-patch-check-fill"></i></div>
+            <h3>Quality Food</h3>
+            <p>Consistent recipes, balanced seasoning, and strict hygiene checks on every order.</p>
+          </div>
+          <div class="why-card">
+            <div class="why-icon"><i class="bi bi-house-heart-fill"></i></div>
+            <h3>Comfortable Dining</h3>
+            <p>Warm lighting, plush seating, and welcoming family dining in Gamma 1.</p>
+          </div>
+          <div class="why-card">
+            <div class="why-icon"><i class="bi bi-emoji-smile-fill"></i></div>
+            <h3>Excellent Service</h3>
+            <p>Attentive table hospitality and prompt packaging for takeaway & local orders.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- H. Customer Testimonials (Clearly labeled as illustrative sample reviews) -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-subtitle"><i class="bi bi-chat-quote-fill"></i> Guest Impressions</span>
+          <h2 class="section-title">Customer Testimonials</h2>
+          <p class="section-desc">Illustrative sample guest reviews showcasing the dining experience at Dine House.</p>
+        </div>
+
+        <div class="testimonials-grid reveal">
+          <article class="testimonial-card">
+            <div class="testimonial-stars" aria-label="5 out of 5 stars">
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+            </div>
+            <p class="testimonial-text">
+              "The Paneer Tikka Lababdar and Dal Bukhara had authentic smoky depth, and the warm lighting in Gamma 1 made our family dinner feel truly special."
+            </p>
+            <div class="testimonial-author">
+              <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80" alt="Ananya Verma" onerror="this.onerror=null;this.src='images/customers/guest-fallback.svg';">
+              <div>
+                <h4>Ananya Verma</h4>
+                <span>Illustrative Sample Review • Greater Noida</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <div class="testimonial-stars" aria-label="5 out of 5 stars">
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+            </div>
+            <p class="testimonial-text">
+              "Rare to find a spot that nails both Tandoori platters and Truffle Mushroom Risotto on the same table. Service was courteous and prompt."
+            </p>
+            <div class="testimonial-author">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80" alt="Rohan Malhotra" onerror="this.onerror=null;this.src='images/customers/guest-fallback.svg';">
+              <div>
+                <h4>Rohan Malhotra</h4>
+                <span>Illustrative Sample Review • Alpha 1</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <div class="testimonial-stars" aria-label="5 out of 5 stars">
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i>
+            </div>
+            <p class="testimonial-text">
+              "We loved the Saffron Rasmalai Tres Leches and Smoked Cinnamon Mojito. Easy parking near Prasandi Market and a super clean dining room."
+            </p>
+            <div class="testimonial-author">
+              <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=80" alt="Priya Nair" onerror="this.onerror=null;this.src='images/customers/guest-fallback.svg';">
+              <div>
+                <h4>Priya Nair</h4>
+                <span>Illustrative Sample Review • Gamma 1</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- I. Restaurant Gallery Preview -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-subtitle"><i class="bi bi-camera-fill"></i> Visual Glimpse</span>
+          <h2 class="section-title">Restaurant Gallery</h2>
+          <p class="section-desc">Inside our dining space, culinary craft, and signature dishes.</p>
+        </div>
+
+        <div class="gallery-grid reveal">
+          <div class="gallery-item" data-category="interior" data-title="Warm Dining Lounge" data-label="Restaurant Interior">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=80" alt="Dine House Warm Dining Lounge" onerror="this.onerror=null;this.src='images/restaurant/interior-fallback.svg';">
+            <div class="gallery-overlay">
+              <span>Restaurant Interior</span>
+              <h4>Warm Dining Lounge</h4>
+            </div>
+          </div>
+          <div class="gallery-item" data-category="indian" data-title="Royal North Indian Spread" data-label="Food Photography">
+            <img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=800&q=80" alt="Royal North Indian Spread" onerror="this.onerror=null;this.src='images/food/dish-fallback.svg';">
+            <div class="gallery-overlay">
+              <span>Food Photography</span>
+              <h4>Royal North Indian Spread</h4>
+            </div>
+          </div>
+          <div class="gallery-item" data-category="chefs" data-title="Artisanal Plating in Progress" data-label="Chef Craft">
+            <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=800&q=80" alt="Chef Plating Dish" onerror="this.onerror=null;this.src='images/chefs/chef-fallback.svg';">
+            <div class="gallery-overlay">
+              <span>Chef Craft</span>
+              <h4>Artisanal Plating in Progress</h4>
+            </div>
+          </div>
+          <div class="gallery-item" data-category="dining" data-title="Evening Table Experience" data-label="Dining Experience">
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=800&q=80" alt="Evening Dining Experience" onerror="this.onerror=null;this.src='images/restaurant/interior-fallback.svg';">
+            <div class="gallery-overlay">
+              <span>Dining Experience</span>
+              <h4>Evening Table Experience</h4>
+            </div>
+          </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 38px;">
+          <a href="gallery.html" class="btn btn-dark">Explore Full Photo Gallery <i class="bi bi-images"></i></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox-modal" id="galleryLightbox" role="dialog" aria-modal="true" aria-label="Image Lightbox">
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close Lightbox"><i class="bi bi-x-lg"></i></button>
+    <button type="button" class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous Image"><i class="bi bi-chevron-left"></i></button>
+    <div class="lightbox-content">
+      <img id="lightboxImg" src="" alt="">
+      <div class="lightbox-caption">
+        <h3 id="lightboxTitle"></h3>
+        <span id="lightboxCat"></span>
+      </div>
+    </div>
+    <button type="button" class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next Image"><i class="bi bi-chevron-right"></i></button>
+  </div>
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand-logo">
+          <img src="images/logo/dine-house-logo.svg" alt="Dine House Logo">
+        </a>
+        <p>
+          A multi-cuisine dining destination in Gamma 1, Greater Noida bringing together North Indian, Tandoori, Chinese, Italian, Asian, and Continental flavours in a warm, refined setting.
+        </p>
+        <div class="social-links" aria-label="Social Media Links">
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+          <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+          <a href="https://wa.me/919540401524" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+          <a href="https://maps.google.com/?q=Prasandi+Market,+Block+F,+Gamma+1,+Greater+Noida,+Uttar+Pradesh+201310" target="_blank" rel="noopener noreferrer" aria-label="Google Maps"><i class="bi bi-geo-alt"></i></a>
+        </div>
+      </div>
+
+      <div>
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="menu.html">Our Menu</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="reservation.html">Table Reservation</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Guest Services</h4>
+        <ul class="footer-links">
+          <li><a href="cart.html">Shopping Cart</a></li>
+          <li><a href="checkout.html">Checkout</a></li>
+          <li><a href="login.html">Guest Login</a></li>
+          <li><a href="register.html">Create Account</a></li>
+          <li><a href="food-details.html?id=1">Chef's Signature Dish</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Visit & Hours</h4>
+        <ul class="footer-contact">
+          <li>
+            <i class="bi bi-geo-alt-fill"></i>
+            <span>Prasandi Market, Block F, Gamma 1, Greater Noida, Uttar Pradesh – 201310, India</span>
+          </li>
+          <li>
+            <i class="bi bi-telephone-fill"></i>
+            <a href="tel:+919540401524">+91 95404 01524</a>
+          </li>
+          <li>
+            <i class="bi bi-clock-fill"></i>
+            <span>Mon – Sun: 11:30 AM – 11:00 PM<br><small style="opacity:0.75;">(Sample hours — call to confirm)</small></span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>&copy; 2026 Dine House, Greater Noida. All Rights Reserved.</span>
+      <span>Sample menu prices, ratings, hours & offers displayed for website preview.</span>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+  <script src="js/menu.js"></script>
+</body>
+</html>

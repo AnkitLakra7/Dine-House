@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Inspect ingredients, portion size, spice profile, and add your chosen dish to your Dine House cart.">
+  <title>Dish Details | Dine House — Greater Noida</title>
+  <link rel="icon" type="image/svg+xml" href="images/logo/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/menu.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo" aria-label="Dine House Home">
+        <img src="images/logo/dine-house-logo.svg" alt="Dine House Logo">
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="menu.html" class="active">Menu</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="reservation.html">Reservation</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="cart.html" class="nav-cart-btn" aria-label="Shopping Cart">
+          <i class="bi bi-bag"></i>
+          <span class="cart-badge">0</span>
+        </a>
+        <div class="nav-auth-area" id="navAuthArea">
+          <a href="login.html" class="btn btn-primary btn-sm"><i class="bi bi-person"></i> Login</a>
+        </div>
+        <button type="button" class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle Menu">
+          <i class="bi bi-list"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <h1>Dish Details</h1>
+        <p>Prepared fresh to order at Dine House, Gamma 1, Greater Noida.</p>
+        <div class="breadcrumb"><a href="index.html">Home</a> <span>/</span> <a href="menu.html">Menu</a> <span>/</span> <span>Details</span></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div id="foodDetailsContainer"></div>
+
+        <div style="margin-top: 64px;">
+          <div class="section-header" style="margin-bottom: 32px;">
+            <span class="section-subtitle">Pair With Your Meal</span>
+            <h2 class="section-title" style="font-size: 2rem;">You May Also Enjoy</h2>
+          </div>
+          <div class="dishes-grid" id="relatedDishesGrid"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand-logo">
+          <img src="images/logo/dine-house-logo.svg" alt="Dine House Logo">
+        </a>
+        <p>
+          A multi-cuisine dining destination in Gamma 1, Greater Noida bringing together North Indian, Tandoori, Chinese, Italian, Asian, and Continental flavours in a warm, refined setting.
+        </p>
+        <div class="social-links" aria-label="Social Media Links">
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+          <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+          <a href="https://wa.me/919540401524" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+          <a href="https://maps.google.com/?q=Prasandi+Market,+Block+F,+Gamma+1,+Greater+Noida,+Uttar+Pradesh+201310" target="_blank" rel="noopener noreferrer" aria-label="Google Maps"><i class="bi bi-geo-alt"></i></a>
+        </div>
+      </div>
+
+      <div>
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="menu.html">Our Menu</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="reservation.html">Table Reservation</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Guest Services</h4>
+        <ul class="footer-links">
+          <li><a href="cart.html">Shopping Cart</a></li>
+          <li><a href="checkout.html">Checkout</a></li>
+          <li><a href="login.html">Guest Login</a></li>
+          <li><a href="register.html">Create Account</a></li>
+          <li><a href="food-details.html?id=1">Chef's Signature Dish</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Visit & Hours</h4>
+        <ul class="footer-contact">
+          <li>
+            <i class="bi bi-geo-alt-fill"></i>
+            <span>Prasandi Market, Block F, Gamma 1, Greater Noida, Uttar Pradesh – 201310, India</span>
+          </li>
+          <li>
+            <i class="bi bi-telephone-fill"></i>
+            <a href="tel:+919540401524">+91 95404 01524</a>
+          </li>
+          <li>
+            <i class="bi bi-clock-fill"></i>
+            <span>Mon – Sun: 11:30 AM – 11:00 PM<br><small style="opacity:0.75;">(Sample hours — call to confirm)</small></span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>&copy; 2026 Dine House, Greater Noida. All Rights Reserved.</span>
+      <span>Sample menu prices, ratings, hours & offers displayed for website preview.</span>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+  <script src="js/menu.js"></script>
+</body>
+</html>

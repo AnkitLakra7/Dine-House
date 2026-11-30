@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Reserve a table at Dine House, Prasandi Market, Block F, Gamma 1, Greater Noida.">
+  <title>Table Reservation | Dine House — Greater Noida</title>
+  <link rel="icon" type="image/svg+xml" href="images/logo/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo" aria-label="Dine House Home">
+        <img src="images/logo/dine-house-logo.svg" alt="Dine House Logo">
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="reservation.html" class="active">Reservation</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="cart.html" class="nav-cart-btn" aria-label="Shopping Cart">
+          <i class="bi bi-bag"></i>
+          <span class="cart-badge">0</span>
+        </a>
+        <div class="nav-auth-area" id="navAuthArea">
+          <a href="login.html" class="btn btn-primary btn-sm"><i class="bi bi-person"></i> Login</a>
+        </div>
+        <button type="button" class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle Menu">
+          <i class="bi bi-list"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <h1>Reserve Your Table</h1>
+        <p>Plan a memorable lunch, dinner, or celebration at Dine House, Gamma 1, Greater Noida.</p>
+        <div class="breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>Table Reservation</span></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="split-grid" style="align-items:start;">
+          <div id="reservationContainer" class="card-panel">
+            <h2 style="font-size:1.6rem; margin-bottom:8px;">Book a Table</h2>
+            <p style="color:var(--color-text-muted); font-size:0.9rem; margin-bottom:22px;">
+              Bookings made online generate an instant demonstration confirmation ID. For immediate live seating confirmation, call <strong>+91 95404 01524</strong>.
+            </p>
+
+            <form id="reservationForm" novalidate>
+              <div class="form-grid">
+                <div class="form-group">
+                  <label class="form-label" for="resName">Customer Name *</label>
+                  <input type="text" id="resName" class="form-control" placeholder="Your full name" required>
+                  <span class="form-error">Please enter your name.</span>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="resPhone">Mobile Number *</label>
+                  <input type="tel" id="resPhone" class="form-control" placeholder="10-digit mobile number" required>
+                  <span class="form-error">Enter a valid 10-digit Indian mobile number.</span>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="resEmail">Email Address *</label>
+                  <input type="email" id="resEmail" class="form-control" placeholder="you@example.com" required>
+                  <span class="form-error">Enter a valid email address.</span>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="resGuests">Number of Guests *</label>
+                  <select id="resGuests" class="form-control" required>
+                    <option value="">Select guests</option>
+                    <option value="1">1 Guest</option>
+                    <option value="2" selected>2 Guests</option>
+                    <option value="3">3 Guests</option>
+                    <option value="4">4 Guests</option>
+                    <option value="6">6 Guests</option>
+                    <option value="8">8 Guests</option>
+                    <option value="10+">10+ Guests (Group Table)</option>
+                  </select>
+                  <span class="form-error">Please select guest count.</span>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="resDate">Reservation Date *</label>
+                  <input type="date" id="resDate" class="form-control" required>
+                  <span class="form-error">Please choose today or a future date.</span>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="resTime">Reservation Time *</label>
+                  <select id="resTime" class="form-control" required>
+                    <option value="">Select time slot</option>
+                    <option value="12:30 PM">12:30 PM (Lunch)</option>
+                    <option value="01:30 PM">01:30 PM (Lunch)</option>
+                    <option value="02:30 PM">02:30 PM (Lunch)</option>
+                    <option value="07:00 PM">07:00 PM (Dinner)</option>
+                    <option value="08:00 PM" selected>08:00 PM (Prime Dinner)</option>
+                    <option value="09:00 PM">09:00 PM (Dinner)</option>
+                    <option value="10:00 PM">10:00 PM (Late Dinner)</option>
+                  </select>
+                  <span class="form-error">Please select a time slot.</span>
+                </div>
+                <div class="form-group full-width">
+                  <label class="form-label" for="resNotes">Special Requests (Optional)</label>
+                  <textarea id="resNotes" class="form-control" rows="3" placeholder="Birthday celebration, high chair needed, quiet corner table, dietary notes..."></textarea>
+                </div>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block">
+                <i class="bi bi-calendar-check"></i> Confirm Table Reservation
+              </button>
+            </form>
+          </div>
+
+          <div class="card-panel" style="background:var(--color-dark-brown); color:var(--color-cream);">
+            <span class="section-subtitle" style="color:var(--color-golden);">Dining Information</span>
+            <h3 style="color:var(--color-white); font-size:1.5rem; margin-bottom:18px;">Plan Your Visit</h3>
+            <ul class="footer-contact" style="margin-bottom:24px;">
+              <li>
+                <i class="bi bi-geo-alt-fill"></i>
+                <span>Prasandi Market, Block F, Gamma 1, Greater Noida, Uttar Pradesh – 201310, India</span>
+              </li>
+              <li>
+                <i class="bi bi-telephone-fill"></i>
+                <a href="tel:+919540401524" style="color:var(--color-golden); font-weight:600;">+91 95404 01524</a>
+              </li>
+              <li>
+                <i class="bi bi-clock-fill"></i>
+                <span>Sample Dining Hours: 11:30 AM – 11:00 PM Daily</span>
+              </li>
+            </ul>
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=800&q=80" alt="Dine House Table Setting" style="border-radius:14px; height:230px; width:100%; object-fit:cover; border:1px solid var(--color-border-gold);" onerror="this.onerror=null;this.src='images/restaurant/interior-fallback.svg';">
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand-logo">
+          <img src="images/logo/dine-house-logo.svg" alt="Dine House Logo">
+        </a>
+        <p>
+          A multi-cuisine dining destination in Gamma 1, Greater Noida bringing together North Indian, Tandoori, Chinese, Italian, Asian, and Continental flavours in a warm, refined setting.
+        </p>
+        <div class="social-links" aria-label="Social Media Links">
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+          <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+          <a href="https://wa.me/919540401524" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+          <a href="https://maps.google.com/?q=Prasandi+Market,+Block+F,+Gamma+1,+Greater+Noida,+Uttar+Pradesh+201310" target="_blank" rel="noopener noreferrer" aria-label="Google Maps"><i class="bi bi-geo-alt"></i></a>
+        </div>
+      </div>
+
+      <div>
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="menu.html">Our Menu</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="reservation.html">Table Reservation</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Guest Services</h4>
+        <ul class="footer-links">
+          <li><a href="cart.html">Shopping Cart</a></li>
+          <li><a href="checkout.html">Checkout</a></li>
+          <li><a href="login.html">Guest Login</a></li>
+          <li><a href="register.html">Create Account</a></li>
+          <li><a href="food-details.html?id=1">Chef's Signature Dish</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Visit & Hours</h4>
+        <ul class="footer-contact">
+          <li>
+            <i class="bi bi-geo-alt-fill"></i>
+            <span>Prasandi Market, Block F, Gamma 1, Greater Noida, Uttar Pradesh – 201310, India</span>
+          </li>
+          <li>
+            <i class="bi bi-telephone-fill"></i>
+            <a href="tel:+919540401524">+91 95404 01524</a>
+          </li>
+          <li>
+            <i class="bi bi-clock-fill"></i>
+            <span>Mon – Sun: 11:30 AM – 11:00 PM<br><small style="opacity:0.75;">(Sample hours — call to confirm)</small></span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>&copy; 2026 Dine House, Greater Noida. All Rights Reserved.</span>
+      <span>Sample menu prices, ratings, hours & offers displayed for website preview.</span>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+  <script src="js/reservation.js"></script>
+</body>
+</html>
